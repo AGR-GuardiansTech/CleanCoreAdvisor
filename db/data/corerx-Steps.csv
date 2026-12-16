@@ -1,0 +1,6 @@
+ID,scenario_ID,sequence,question
+33333333-3333-3333-3333-333333333333,11111111-1111-1111-1111-111111111111,1,Is the SAP artifact listed in the Cloudification Repository?
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,11111111-1111-1111-1111-111111111111,2,Is it listed as Classic API?
+ffffffff-ffff-ffff-ffff-ffffffffffff,11111111-1111-1111-1111-111111111111,3,Is it listed as No API?
+abababab-abab-abab-abab-abababababab,11111111-1111-1111-1111-111111111111,4,Is it listed as Not to be released?
+cdcdcdcd-cdcd-cdcd-cdcd-cdcdcdcdcdcd,11111111-1111-1111-1111-111111111111,5,Is the object marked as an internal object by SAP?

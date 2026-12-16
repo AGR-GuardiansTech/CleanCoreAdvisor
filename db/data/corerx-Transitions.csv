@@ -1,0 +1,11 @@
+ID,step_ID,answer,nextStep_ID,outcome_ID
+a1a1a1a1-a1a1-a1a1-a1a1-a1a1a1a1a1a1,33333333-3333-3333-3333-333333333333,Yes,eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,
+b2b2b2b2-b2b2-b2b2-b2b2-b2b2b2b2b2b2,33333333-3333-3333-3333-333333333333,No,cdcdcdcd-cdcd-cdcd-cdcd-cdcdcdcdcdcd,
+c3c3c3c3-c3c3-c3c3-c3c3-c3c3c3c3c3c3,eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,Yes,,22222222-2222-2222-2222-222222222222
+d4d4d4d4-d4d4-d4d4-d4d4-d4d4d4d4d4d4,eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,No,ffffffff-ffff-ffff-ffff-ffffffffffff,
+e5e5e5e5-e5e5-e5e5-e5e5-e5e5e5e5e5e5,ffffffff-ffff-ffff-ffff-ffffffffffff,Yes,,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa
+f6f6f6f6-f6f6-f6f6-f6f6-f6f6f6f6f6f6,ffffffff-ffff-ffff-ffff-ffffffffffff,No,abababab-abab-abab-abab-abababababab,
+a7a7a7a7-a7a7-a7a7-a7a7-a7a7a7a7a7a7,abababab-abab-abab-abab-abababababab,Yes,,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa
+b8b8b8b8-b8b8-b8b8-b8b8-b8b8b8b8b8b8,abababab-abab-abab-abab-abababababab,No,cdcdcdcd-cdcd-cdcd-cdcd-cdcdcdcdcdcd,
+c9c9c9c9-c9c9-c9c9-c9c9-c9c9c9c9c9c9,cdcdcdcd-cdcd-cdcd-cdcd-cdcdcdcdcdcd,Yes,,bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb
+d0d0d0d0-d0d0-d0d0-d0d0-d0d0d0d0d0d0,cdcdcdcd-cdcd-cdcd-cdcd-cdcdcdcdcdcd,No,,cccccccc-cccc-cccc-cccc-cccccccccccc

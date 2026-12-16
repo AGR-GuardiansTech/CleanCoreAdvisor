@@ -1,0 +1,5 @@
+ID,code,title,guidance,severity,note
+22222222-2222-2222-2222-222222222222,B,Level B,Use the released Classic API,Success,
+aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,D,Level D,Do not use this artifact,Error,
+bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,C_COND,Level C (conditional clean core),Create a Z wrapper. Do not release the wrapper under a C1 contract,Warning,A Z wrapper released under a C1 contract does not make the wrapper Level A. The wrapper itself is always Level C
+cccccccc-cccc-cccc-cccc-cccccccccccc,C_WRAP,Level C,Create a Z wrapper. Release the wrapper under a C1 contract only if you plan to call it from an ABAP Cloud language version object,Warning,Using a Z wrapper released under a C1 contract does not make the consumer Level A. The wrapper itself is always Level C
