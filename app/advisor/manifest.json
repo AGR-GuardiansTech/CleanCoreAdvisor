@@ -5,13 +5,6 @@
     "id": "corerx.advisor",
     "type": "application",
     "title": "CoreRx",
-    "dataSources": {
-      "mainService": {
-        "uri": "/odata/v4/advisor/",
-        "type": "OData",
-        "settings": { "odataVersion": "4.0" }
-      }
-    },
     "applicationVersion": { "version": "1.0.0" }
   },
   "sap.ui5": {
@@ -23,12 +16,6 @@
       "viewName": "corerx.advisor.view.App",
       "type": "XML",
       "id": "app"
-    },
-    "models": {
-      "": {
-        "dataSource": "mainService",
-        "type": "sap.ui.model.odata.v4.ODataModel"
-      }
     }
   }
 }

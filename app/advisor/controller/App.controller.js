@@ -3,7 +3,8 @@ sap.ui.define(
   function (Controller, JSONModel) {
     "use strict";
 
-    const SERVICE = "/odata/v4/advisor/";
+    // const SERVICE = "/odata/v4/advisor/"; for github localhosting
+    const SERVICE = "data/";
     const CLOUDIFICATION_URL = "https://sap.github.io/abap-atc-cr-cv-s4hc/";
 
     return Controller.extend("corerx.advisor.controller.App", {
@@ -16,8 +17,10 @@ sap.ui.define(
         this.getView().setModel(this._oFlow, "flow");
 
         const [oScenarios, oOutcomes] = await Promise.all([
-          this._get("Scenarios?$expand=steps($expand=transitions)"),
-          this._get("Outcomes"),
+          // this._get("Scenarios?$expand=steps($expand=transitions)"), for github localhosting
+          this._get("scenarios.json"), 
+          // this._get("Outcomes"), for github localhosting
+          this._get("outcomes.json"),
         ]);
         this._aScenarios = oScenarios.value;
         this._mOutcomes = new Map(oOutcomes.value.map((o) => [o.ID, o]));
