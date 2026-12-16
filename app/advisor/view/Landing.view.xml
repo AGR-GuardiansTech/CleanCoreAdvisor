@@ -1,0 +1,16 @@
+<mvc:View controllerName="corerx.advisor.controller.Landing" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page title="CoreRx" showHeader="true">
+    <HBox wrap="Wrap" class="sapUiMediumMargin">
+      <GenericTile class="sapUiSmallMargin" header="Clean Core Advisor" subheader="Learn the clean core levels" press=".onAdvisorPress">
+        <TileContent>
+          <ImageContent src="sap-icon://education" />
+        </TileContent>
+      </GenericTile>
+      <GenericTile class="sapUiSmallMargin" header="Live assessment" subheader="Check your SAP objects (coming soon)" state="Disabled">
+        <TileContent>
+          <ImageContent src="sap-icon://search" />
+        </TileContent>
+      </GenericTile>
+    </HBox>
+  </Page>
+</mvc:View>

@@ -1,21 +1,58 @@
 {
   "_version": "1.60.0",
-
   "sap.app": {
     "id": "corerx.advisor",
     "type": "application",
     "title": "CoreRx",
-    "applicationVersion": { "version": "1.0.0" }
+    "applicationVersion": {
+      "version": "1.0.0"
+    }
   },
   "sap.ui5": {
     "dependencies": {
       "minUI5Version": "1.120.0",
-      "libs": { "sap.m": {}, "sap.ui.core": {} }
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
     },
     "rootView": {
-      "viewName": "corerx.advisor.view.App",
+      "viewName": "corerx.advisor.view.Root",
       "type": "XML",
-      "id": "app"
+      "id": "root"
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "type": "View",
+        "viewType": "XML",
+        "path": "corerx.advisor.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "async": true
+      },
+      "routes": [
+        {
+          "name": "landing",
+          "pattern": "",
+          "target": "landing"
+        },
+        {
+          "name": "advisor",
+          "pattern": "advisor",
+          "target": "advisor"
+        }
+      ],
+      "targets": {
+        "landing": {
+          "name": "Landing",
+          "id": "landing"
+        },
+        "advisor": {
+          "name": "Advisor",
+          "id": "advisor"
+        }
+      }
     }
   }
 }

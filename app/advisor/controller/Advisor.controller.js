@@ -7,7 +7,7 @@ sap.ui.define(
     const SERVICE = "data/";
     const CLOUDIFICATION_URL = "https://sap.github.io/abap-atc-cr-cv-s4hc/";
 
-    return Controller.extend("corerx.advisor.controller.App", {
+    return Controller.extend("corerx.advisor.controller.Advisor", {
       onInit: async function () {
         this._oFlow = new JSONModel({
           scenarios: [],
@@ -18,7 +18,7 @@ sap.ui.define(
 
         const [oScenarios, oOutcomes] = await Promise.all([
           // this._get("Scenarios?$expand=steps($expand=transitions)"), for github localhosting
-          this._get("scenarios.json"), 
+          this._get("scenarios.json"),
           // this._get("Outcomes"), for github localhosting
           this._get("outcomes.json"),
         ]);
@@ -29,7 +29,9 @@ sap.ui.define(
           this._aScenarios.map((o) => ({ key: o.ID, text: o.title })),
         );
       },
-
+      onNavBack: function () {
+        this.getOwnerComponent().getRouter().navTo("landing");
+      },
       onScenarioChange: function (oEvent) {
         const sKey = oEvent.getParameter("selectedItem").getKey();
         const oScenario = this._aScenarios.find((o) => o.ID === sKey);
